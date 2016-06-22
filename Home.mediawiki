@@ -38,7 +38,8 @@ Projekte welche Geld erfordern könnten in mehrere Schritte gegliedert werden:
 * Auswahl eines Angebots
 * Nachträgliche Bewertung des Angebots und Bewertung des gesamten Gesetzes
 
-=== Offene Fragen ===
+=== Offene Themen===
+==== User ====
 * Können Organisationen / Firmen / Stiftungen... auch bei Open Democracy teilnehmen? Wie?
 ==== Sortieren und Finden ====
 * Wie kann gezielt das gesucht werden was man möchte?
@@ -47,6 +48,8 @@ Projekte welche Geld erfordern könnten in mehrere Schritte gegliedert werden:
 * Wie kann der örtliche Umkreis eingeschränkt werden
 * Wie wird mit verschiedenen Sprachen umgegangen
 * In welcher Sprache werden Tags angelegt
+==== Programmierung ====
+
 
 
 == Hintergrund ==
