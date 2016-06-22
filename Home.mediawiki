@@ -1,15 +1,29 @@
-{{TOC limit|2}}
 == Allgemein ==
 === Beschreibung ===
-=== Ziele ===
+=== Zielsetzung ===
+* Aufbau einer Plattform bei welcher jeder an Politischen Ideen mitarbeiten kann
+* Übernahme der Grundzüge des Github-Prinzips --> Projekte können erstellt und von jedem weiter bearbeitet werden, alles bleibt erhalten. Der Ersteller bleibt Admin so lange er Änderungen zustimmt. Lehnt er eine Änderung ab teilt sich das Projekt auf und die beiden Zweige leben unabhängig voneinander weiter
+* Jeder User hat sein eigenes Profil, welches für alle anderen User sichtbar ist. Das Profil beinhaltet eigene Angaben, alle bearbeiteten Projekte, Kollegen...
+* User können sich offen oder anonym registrieren
+** es sind beliebig viele anonyme Accounts möglich
+** anonyme Nutzer haben keine Stimmrechte oder Rechte welche Entscheidungen zu treffen
+** anonyme Accounts können vom User in einen bestehenden öffentlichen Account integriert werden wenn gewünscht (ab dann ist natürlich nichts mehr anonym)
+* Open Democracy besteht aus verschiedenen Teilen:
+** einer Datenbank in welcher alle Projekte, Verknüpfungen und sonstige Informationen abgelegt sind
+** den eigentlichen Frontend-Seiten für die User (ähnlich einer Facebook-Frontend Seite), welche auf die Datenbank zugreift. Es kann für unterschiedliche Bedürfnisse unterschiedliche Frontend-Seiten geben (Open Source)
+
 === Ideen ===
+==== Technik ====
+* Aufbau des Projekts als Per-to-Per Netz
+* Blockchain-Integration um sicherzustellen, dass Inhalte nicht im Nachhinein manipuliert werden
+* Schutz, bzw. Verschleierung des Ortes der Datenübertragung - Inhalte können öffentlich sein, der Ort an welchem sich ein User befindet muss verschleiert werden
 ==== Sortierung ====
 * Tags / Labels
 * Kategorien von Wikipedia übernehmen
 * bei Gesetzen in Anlehnung an bestehende Gesetze oder mit Vorgänger von einem bestehenden Gesetz
 * sehr gute Suche entsprechend Stackoverflow
 ==== Projekte ====
-==== Finanzierungsbedürftige Projekte
+==== Finanzbedürftige Projekte
 Projekte welche Geld erfordern könnten in mehrere Schritte gegliedert werden:
 * Erarbeitung der Projekte mit Lastenheft
 * Angebotseinholung von verschiedenen Anbietern
