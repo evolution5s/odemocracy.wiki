@@ -1,7 +1,7 @@
 == Allgemein ==
 === Beschreibung ===
 === Ziele ===
-== Offene Fragen ==
+=== Offene Fragen ===
 == Hintergrund ==
 == Vergleich mit ähnlichen Projekten ==
 == Vergleich mit anderen Plattformen mit Schnittmenge ==
