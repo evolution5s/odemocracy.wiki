@@ -1,4 +1,4 @@
-{{TOC limit}}
+{{TOC limit|2}}
 == Allgemein ==
 === Beschreibung ===
 === Ziele ===
