@@ -12,6 +12,14 @@
 ** einer Datenbank in welcher alle Projekte, Verknüpfungen und sonstige Informationen abgelegt sind
 ** den eigentlichen Frontend-Seiten für die User (ähnlich einer Facebook-Frontend Seite), welche auf die Datenbank zugreift. Es kann für unterschiedliche Bedürfnisse unterschiedliche Frontend-Seiten geben (Open Source)
 
+=== Nutzen ===
+* Jeder User wird in die Lage versetzt an einem politischen Thema mitzuarbeiten oder ein neues Thema aufzubauen
+* Aktuelle Themen können unmittelbar aufgegriffen werden
+* Politische Problemstellungen können in großen Gruppen effizient bearbeitet werden. 
+* Es wird sichtbar wie viele Menschen sich für ein Thema interessieren und welches Ergebnis dabei herauskommt
+* Themen werden verständlich und nachvollziehbar
+* Es ist sichtbar welcher Nutzer wann was erstellt oder geändert hat
+
 === Ideen ===
 ==== Technik ====
 * Aufbau des Projekts als Per-to-Per Netz
