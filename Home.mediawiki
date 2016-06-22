@@ -2,11 +2,43 @@
 == Allgemein ==
 === Beschreibung ===
 === Ziele ===
+=== Ideen ===
+==== Sortierung ====
+* Tags / Labels
+* Kategorien von Wikipedia übernehmen
+* bei Gesetzen in Anlehnung an bestehende Gesetze oder mit Vorgänger von einem bestehenden Gesetz
+* sehr gute Suche entsprechend Stackoverflow
+==== Projekte ====
+==== Finanzierungsbedürftige Projekte
+Projekte welche Geld erfordern könnten in mehrere Schritte gegliedert werden:
+* Erarbeitung der Projekte mit Lastenheft
+* Angebotseinholung von verschiedenen Anbietern
+* Gegebenenfalls Nachbesserungen
+* Auswahl eines Angebots
+* Nachträgliche Bewertung des Angebots und Bewertung des gesamten Gesetzes
+
 === Offene Fragen ===
 * Können Organisationen / Firmen / Stiftungen... auch bei Open Democracy teilnehmen? Wie?
+==== Sortieren und Finden ====
+* Wie kann gezielt das gesucht werden was man möchte?
+* Wie kann verhindert werden, dass man Dinge nicht findet?
+* Wie können ähnliche Projekte miteinander verknüpft werden
+* Wie kann der örtliche Umkreis eingeschränkt werden
+* Wie wird mit verschiedenen Sprachen umgegangen
+* In welcher Sprache werden Tags angelegt
+
+
 == Hintergrund ==
 == Vergleich mit ähnlichen Projekten ==
 == Vergleich mit anderen Plattformen mit Schnittmenge ==
+=== Facebook ===
+Facebook läd zum verweilen ein - man wird von der Seite "gefangen", jedoch ist das was man tut nicht gezielt oder effektiv
+=== Stackoverflow ===
+Stackoverflow ist überladen und macht erst einmal einen unsortieren Eindruck. Die Suche ist sehr gut, allerdings hat man das Gefühl nicht zu wissen ob man alles findet
+=== Wikipedia ===
+Wikipedia hat eine sehr gute Aufteilung der Kategorien - auch in anderen Sprachen
+Sowohl bei Stackoverflow als auch bei Wikipedia gibt es Erfahrungsstufen oder ähnliches, welche definieren wann man welche Rechte hat. Bei Wikipedia darf man erst ab einer gewissen Stufe Artikel einstellen ohne dass jemand anderes diese sichtet. Um einen Artikel sichten zu dürfen muss man auch wieder eine bestimmte Erfahrungsstufe erreichen. Bei Stackoverflow dürfen nur Tags vergeben werden wenn man eine gewisse positive Stimmenanzahl erreicht ist. 
+
 == Finanzierung des Projekts ==
 === Ideen ===
 * Betterplace.org
