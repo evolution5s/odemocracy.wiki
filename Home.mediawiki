@@ -28,27 +28,29 @@
 * Organisationen / Vereine / Stiftungen / Firmen
 * Anonyme Nutzer
 
-Value Propositions:
+==== Werte- und Nutzenversprechen (Value Propositions)====
+* Politische Partizipation
+* große Reichweite der eigenen Ideen / Projekte
+* Lernen
+* Nachvollziehbarkeit von Projekten (Zeitlich)
+* politisches Wissen
+* Erfahrungsaustausch
+* Partizipation von zu Hause aus
+* Effektive Bearbeitung von Konzepten / Gesetzen / Initiativen / Projekten
+* Darstellung der eigenen politischen Meinung
+* Selbstdarstellung / Selbstverwirklichung im politischen Kontext
+* Erarbeiten von Projekten / Zielen in großen Gruppen
 
-	* Politische Partizipation
-	* große Reichweite der eigenen Ideen / Projekte
-	* Lernen
-	* Nachvollziehbarkeit von Projekten (Zeitlich)
-	* politisches Wissen
-	* Erfahrungsaustausch
-	* Partizipation von zu Hause aus
-	* Effektive Bearbeitung von Konzepten / Gesetzen / Initiativen / Projekten
-	* Darstellung der eigenen politischen Meinung
-	* Selbstdarstellung / Selbstverwirklichung im politischen Kontext
-	* Erarbeiten von Projekten / Zielen in großen Gruppen
+==== Kommunikations- und Vertriebskanäle (Channels) ====
+* Webseite, bzw. Peer-to-Peer Programm
+* Mobile App
+* Trennung zwischen Front- und Backend
 
-
-Channels: 
-
-	* Webseite, bzw. Peer-to-Peer Programm
-	* Mobile App
-	* Trennung zwischen Front- und Backend
-
-
+==== Kundenbeziehungen ====
+==== Einnahmequellen ====
+==== Die wichtigsten Ressourcen ====
+==== Die wichtigsten Aktivitäten ====
+==== Die wichtigsten Partner ====
+==== Kostenstruktur ====
 
 
