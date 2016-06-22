@@ -3,12 +3,52 @@
 === Beschreibung ===
 === Ziele ===
 === Offene Fragen ===
+* Können Organisationen / Firmen / Stiftungen... auch bei Open Democracy teilnehmen? Wie?
 == Hintergrund ==
 == Vergleich mit ähnlichen Projekten ==
 == Vergleich mit anderen Plattformen mit Schnittmenge ==
 == Finanzierung des Projekts ==
+=== Ideen ===
+* Betterplace.org
+* Kickstarter
+* Stipendien
+* Förderprogramme Bund / EU
+* Open Knowledge Foundation
 == Business Model ==
 === Canvas ===
-# Test 
-## Test 2
+[http://ragazzi-group.de/2011/04/business-model-canvas-die-9-bausteine-eines-geschaftsmodells/]
+
+==== Schlüsselpartner ====
+
+==== Kundensegmente (Customer Segments)====
+* Internetnutzer
+* Entwickler
+* Menschen mit einer Meinung
+* Politiker
+* Organisationen / Vereine / Stiftungen / Firmen
+* Anonyme Nutzer
+
+Value Propositions:
+
+	* Politische Partizipation
+	* große Reichweite der eigenen Ideen / Projekte
+	* Lernen
+	* Nachvollziehbarkeit von Projekten (Zeitlich)
+	* politisches Wissen
+	* Erfahrungsaustausch
+	* Partizipation von zu Hause aus
+	* Effektive Bearbeitung von Konzepten / Gesetzen / Initiativen / Projekten
+	* Darstellung der eigenen politischen Meinung
+	* Selbstdarstellung / Selbstverwirklichung im politischen Kontext
+	* Erarbeiten von Projekten / Zielen in großen Gruppen
+
+
+Channels: 
+
+	* Webseite, bzw. Peer-to-Peer Programm
+	* Mobile App
+	* Trennung zwischen Front- und Backend
+
+
+
 
