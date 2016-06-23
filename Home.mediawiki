@@ -1,8 +1,10 @@
 == Allgemein ==
 === Beschreibung ===
 * Aufbau einer Plattform bei welcher jeder an Politischen Ideen mitarbeiten kann
-* Übernahme der Grundzüge des Github-Prinzips --> Projekte können erstellt und von jedem weiter bearbeitet werden, alles bleibt erhalten. Der Ersteller bleibt Admin so lange er Änderungen zustimmt. Lehnt er eine Änderung ab teilt sich das Projekt auf und die beiden Zweige leben unabhängig voneinander weiter
+* Übernahme der Grundzüge des Github-Prinzips --> Projekte können von jedem User erstellt und von jedem weiter bearbeitet werden, alles bleibt erhalten. Der Ersteller bleibt Admin so lange er Änderungen zustimmt. Lehnt er eine Änderung ab teilt sich das Projekt (Fork) auf und die beiden Zweige leben unabhängig voneinander weiter
 * Jeder User hat sein eigenes Profil, welches für alle anderen User sichtbar ist. Das Profil beinhaltet eigene Angaben, alle bearbeiteten Projekte, Kollegen...
+* User können Projekten oder anderen Usern eine Stimme geben (vote)
+* User können Projekten oder Usern folgen, so dass sie über diese Projekte oder User auf dem Laufenden gehalten werden
 * User können sich offen oder anonym registrieren
 ** es sind beliebig viele anonyme Accounts möglich
 ** anonyme Nutzer haben keine Stimmrechte oder Rechte welche Entscheidungen zu treffen
@@ -23,7 +25,7 @@
 ==== Technik ====
 * Aufbau des Projekts als Per-to-Per Netz
 * Blockchain-Integration um sicherzustellen, dass Inhalte nicht im Nachhinein manipuliert werden
-* Schutz, bzw. Verschleierung des Ortes der Datenübertragung - Inhalte können öffentlich sein, der Ort an welchem sich ein User befindet muss verschleiert werden
+* Schutz, bzw. Verschleierung des Ortes der Datenübertragung - Inhalte sind öffentlich, der Ort an welchem sich ein User befindet muss verschleiert werden
 ==== Sortierung ====
 * Tags / Labels
 * Kategorien von Wikipedia übernehmen
