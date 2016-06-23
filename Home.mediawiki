@@ -32,7 +32,7 @@
 * bei Gesetzen in Anlehnung an bestehende Gesetze oder mit Vorgänger von einem bestehenden Gesetz
 * sehr gute Suche entsprechend Stackoverflow
 ==== Projekte ====
-==== Finanzbedürftige Projekte
+===== Finanzbedürftige Projekte =====
 Projekte welche Geld erfordern könnten in mehrere Schritte gegliedert werden:
 * Erarbeitung der Projekte mit Lastenheft
 * Angebotseinholung von verschiedenen Anbietern
@@ -51,8 +51,6 @@ Projekte welche Geld erfordern könnten in mehrere Schritte gegliedert werden:
 * Wie wird mit verschiedenen Sprachen umgegangen
 * In welcher Sprache werden Tags angelegt
 ==== Programmierung ====
-
-
 
 == Hintergrund ==
 === Vergleich mit ähnlichen Projekten ===
